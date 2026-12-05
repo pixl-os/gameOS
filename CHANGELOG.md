@@ -13,7 +13,9 @@ All notable changes to this project will be documented in this file (focus on ch
 	- fix gridview spacer linked to old pixL issue #6
 	- fix to remove errors when game/search are not defined
 	- fix icon/icon title display for override/.p2k/.key
-
+    - fix box3dview to well manage texture rotation for snes europe/us/japan boxes (for horizontal ones)
+    - fix for "choosen media"
+    - 
 - features:
 	- use icons of teknoparrot included in pixL OS + display details (if no scrap)
 	- use json metadata of teknoparrot included in pixL OS (if no scrap)
@@ -32,6 +34,10 @@ All notable changes to this project will be documented in this file (focus on ch
         - new way to manage visibility to avoid crash at destroy in pixL
         - new way to manage overlay/zoom in vertical list and grid
         - set as "Beta" in version for the moment
+    - add more MediaList items to display in gameview
+    - add capacity in grid to manage size of griditem for all type of media now
+    - add feature to display pixL overlays in theme grid if selected as media
+    - improve management of colors from theme and link to Pegasus-Frontend now
 
 ## [pixL-master] - 2025-05-08 - v1.32
 - fixes:
