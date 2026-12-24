@@ -8,6 +8,9 @@ All notable changes to this project will be documented in this file (focus on ch
 	- add taito type x also (x+, x0, x2, x3, x4) - color only for the moment
 	- show round "beta" logo only when we select system from main view
 	- add color logos for 4 teknoparrot sub systems (lindbergh, nesicaxlive, ringedge, ringwide, namcoes3)
+    - add sega alls logo (just color one, still to do others)
+    - add/update system "color" logo supported by teknoparrot/windows-arcade-loader
+    - add/update system "white" and "black" logos supported by teknoparrot/windows-arcade-loader
 
 - fixes:
 	- fix gridview spacer linked to old pixL issue #6
